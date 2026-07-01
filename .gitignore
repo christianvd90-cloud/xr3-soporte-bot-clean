@@ -1,0 +1,37 @@
+# ============================================
+# XR3 Bot - Archivos que NUNCA deben subirse
+# ============================================
+
+# Secretos y configuración local
+.env
+*.env
+!.env.example
+
+# Base de datos con datos personales de técnicos (user_id, producción)
+*.db
+xr3_datos.db
+
+# Logs (pueden contener datos en runtime)
+*.log
+xr3_bot.log
+xr3_bot_error.log
+
+# launchd / configuración del servicio local
+*.plist
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
